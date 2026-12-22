@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendra — Discover More. Live Better.</title>
+  <meta name="description" content="Vendra — Discover More. Live Better. Curated multi-category essentials across fashion, electronics, beauty, home, and lifestyle.">
+  <meta name="theme-color" content="#F3F9FF">
+
+  <link rel="icon" type="image/svg+xml" href="./assets/logo/svg/vendra-app-icon.svg">
+  <link rel="apple-touch-icon" href="./assets/logo/png/vendra-app-icon.png">
+
+  <!-- Typography: Cormorant Garamond (Display) & DM Sans (UI / Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 Grid & Utilities + Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" crossorigin="anonymous">
+
+  <!-- Vendra Design System & Styles -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Global Announcement Bar -->
+  <div id="site-announcement" class="announcement-bar" role="region" aria-label="Store announcement"></div>
+
+  <!-- Persistent Site Header -->
+  <header id="site-header" class="site-header"></header>
+
+  <!-- Primary View Outlet -->
+  <main id="main-content" class="site-main" tabindex="-1">
+    <div id="app-view" class="app-view"></div>
+  </main>
+
+  <!-- Persistent Site Footer -->
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <!-- Overlay, Drawer & Notification Regions -->
+  <div id="overlay-root"></div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <!-- Screen Reader Live Announcements -->
+  <div id="live-polite" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="live-assertive" class="visually-hidden" aria-live="assertive" aria-atomic="true"></div>
+
+  <noscript>
+    <div class="container py-5">
+      <p>Vendra requires JavaScript enabled to browse products and manage your shopping bag.</p>
+    </div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

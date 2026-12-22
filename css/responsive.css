@@ -1,0 +1,511 @@
+/* ==========================================================================
+   VENDRA — RESPONSIVE.CSS
+   Breakpoints & Accessibility Media Rules
+   Ranges: Mobile (320-767), Tablet (768-1023), Desktop (1024+)
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Tablet (768px and up)
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) {
+  :root {
+    --gutter-x: var(--s5);
+    --section-py: var(--s9);
+  }
+
+  .v-section-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .v-category-thumb__ring,
+  .v-skeleton-category__circle {
+    inline-size: 96px;
+    block-size: 96px;
+  }
+
+  .v-promo-tile--has-media {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+
+  .v-promo-banner {
+    min-block-size: 320px;
+    padding: var(--s6) var(--s7);
+  }
+
+  .v-promo-banner--sage::after {
+    background: var(--banner-sage-scrim);
+  }
+
+  .v-promo-banner--cream::after {
+    background: var(--banner-cream-scrim);
+  }
+
+  .v-promo-banner__content {
+    max-inline-size: 56%;
+  }
+
+  .v-hero-carousel__slide {
+    min-block-size: 420px;
+    align-items: center;
+  }
+
+  .v-hero-carousel__slide--sage .v-hero-carousel__scrim {
+    background: var(--hero-sage-scrim);
+  }
+
+  .v-hero-carousel__slide--cream .v-hero-carousel__scrim {
+    background: var(--hero-cream-scrim);
+  }
+
+  .v-hero-carousel__slide--charcoal .v-hero-carousel__scrim {
+    background: var(--hero-charcoal-scrim);
+  }
+
+  .v-hero-carousel__container {
+    padding-block: var(--s7);
+  }
+
+  .v-hero-carousel__content {
+    max-inline-size: 44ch;
+  }
+
+  .v-showcase-grid-cards,
+  .v-product-grid,
+  .v-shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--s5);
+  }
+
+  .v-specs-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v-reviews-layout {
+    grid-template-columns: 320px minmax(0, 1fr);
+    gap: var(--s7);
+  }
+
+  .v-checkout-fields-grid--2,
+  .v-confirmation-meta {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v-cart-item {
+    grid-template-columns: 96px minmax(0, 1fr);
+    padding: var(--s5);
+  }
+
+  .v-cart-item__media {
+    inline-size: 96px;
+    block-size: 96px;
+  }
+
+  .v-hero__chips-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v-collections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .v-value-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-newsletter-banner {
+    grid-template-columns: 1fr 1fr;
+    min-block-size: 480px;
+  }
+
+  .footer-newsletter-panel {
+    padding: var(--s8) var(--s7);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--s2) var(--s5);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Desktop (1024px and up)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1024px) {
+  :root {
+    --gutter-x: var(--s6);
+    --section-py: var(--s10);
+  }
+
+  .primary-nav {
+    display: block;
+  }
+
+  .header-menu-btn {
+    display: none;
+  }
+
+  .header-bag-label {
+    display: inline;
+  }
+
+  .header-left {
+    gap: var(--s7);
+  }
+
+  .v-showcase-grid-cards,
+  .v-product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .v-promo-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  .v-promo-banner {
+    block-size: 340px;
+    min-block-size: 340px;
+    padding: var(--s7);
+  }
+
+  .v-hero-carousel__slide {
+    min-block-size: 430px;
+    block-size: clamp(420px, 34vw, 490px);
+  }
+
+  .v-hero-carousel__container {
+    padding-inline: var(--s9);
+    padding-block: var(--s7);
+  }
+
+  .v-hero-carousel__arrow {
+    position: absolute;
+    inset-block-start: 50%;
+    transform: translateY(-50%);
+  }
+
+  .v-hero-carousel__arrow--prev {
+    inset-inline-start: var(--s4);
+  }
+
+  .v-hero-carousel__arrow--next {
+    inset-inline-end: var(--s4);
+  }
+
+  .v-hero-carousel__controls {
+    position: static;
+  }
+
+  .v-hero-carousel__markers {
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+  }
+
+  .v-category-strip {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    overflow: visible;
+    padding-block-end: 0;
+  }
+
+  .v-collections-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .v-shop-layout {
+    grid-template-columns: 272px minmax(0, 1fr);
+    gap: var(--s7);
+    align-items: start;
+  }
+
+  .v-shop-sidebar {
+    display: block;
+    position: sticky;
+    inset-block-start: 92px;
+  }
+
+  .v-shop-filter-trigger {
+    display: none;
+  }
+
+  .v-density-toggle {
+    display: inline-flex;
+  }
+
+  .v-shop-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .v-shop-grid--cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .v-pdp-grid {
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: var(--s8);
+  }
+
+  .v-pdp-gallery {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: var(--s4);
+    align-items: start;
+  }
+
+  .v-pdp-stage {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .v-pdp-thumbs {
+    grid-column: 1;
+    grid-row: 1;
+    flex-direction: column;
+    overflow-x: visible;
+    overflow-y: auto;
+    max-block-size: 540px;
+    padding-block-end: 0;
+  }
+
+  .v-pdp-thumb-btn {
+    flex: 0 0 80px;
+    inline-size: 80px;
+    block-size: 80px;
+  }
+
+  .v-commerce-layout {
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: var(--s7);
+  }
+
+  .v-commerce-summary {
+    position: sticky;
+    inset-block-start: 92px;
+  }
+
+  .footer-newsletter-panel {
+    padding: var(--s9);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--s5);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Wide & Extra-Wide Refinements (1280px / 1440px)
+   -------------------------------------------------------------------------- */
+@media (min-width: 1280px) {
+  :root {
+    --gutter-x: var(--s6);
+  }
+
+  .v-hero-carousel__container {
+    padding-inline: var(--gutter-x);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Mobile Refinements (< 768px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 767.98px) {
+  .vendra-logo-img {
+    block-size: 30px;
+  }
+
+  .header-actions {
+    gap: var(--s1);
+  }
+
+  .header-login-btn,
+  .header-signup-btn {
+    padding-inline: var(--s3);
+    font-size: var(--fs-body-m);
+  }
+
+  .header-account-avatar {
+    inline-size: 32px;
+    block-size: 32px;
+  }
+}
+
+@media (max-width: 639.98px) {
+  .header-auth-slot .header-login-btn {
+    display: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+
+  .v-promo-banner__content {
+    max-inline-size: 84%;
+  }
+
+  .v-product-grid,
+  .v-showcase-grid-cards,
+  .v-shop-grid {
+    gap: var(--s3);
+  }
+
+  .v-shop-toolbar {
+    padding: var(--s3);
+  }
+
+  .v-shop-sort {
+    inline-size: 100%;
+    justify-content: space-between;
+  }
+
+  .v-shop-sort__select {
+    flex: 1 1 auto;
+    min-inline-size: 0;
+  }
+
+  .v-product-card {
+    padding: var(--s2);
+  }
+
+  .v-product-card__stage {
+    margin-block-end: var(--s2);
+  }
+
+  .v-product-card__img {
+    padding: var(--s3);
+  }
+
+  .toast-region {
+    inset-inline: var(--s3);
+    inset-block-end: var(--s3);
+    max-inline-size: none;
+  }
+
+  .v-cart-item {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: var(--s3);
+  }
+
+  .v-cart-item__media {
+    inline-size: 76px;
+    block-size: 76px;
+  }
+
+  .v-summary-card,
+  .v-checkout-card,
+  .v-confirmation-card {
+    padding: var(--s4);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Touch / Coarse Pointer Devices (Always Show Card Quick-Add & >=44px Hits)
+   -------------------------------------------------------------------------- */
+@media (hover: none), (pointer: coarse) {
+  .v-product-card__quick-wrap {
+    position: static;
+    opacity: 1;
+    transform: none;
+    margin-block-start: var(--s2);
+  }
+
+  .v-product-card__quick-btn {
+    box-shadow: var(--e0);
+  }
+
+  :where(a.v-btn, button, .v-icon-btn, .v-filter-cat-btn, .v-check-option) {
+    min-block-size: var(--touch-min);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Reduced Motion Scroll Rule (Individual animations opt-in via no-preference)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   7. Forced Colors (High Contrast) Support
+   -------------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  .v-btn,
+  .v-icon-btn,
+  .v-chip,
+  .v-pill,
+  .v-product-card,
+  .v-promo-tile,
+  .v-filter-sidebar,
+  .v-state-card,
+  .v-drawer,
+  .v-search-dialog,
+  .vendra-toast,
+  .phase-surface-card,
+  .v-shop-toolbar,
+  .v-pagination__btn,
+  .v-pdp-stage,
+  .v-pdp-thumb-btn,
+  .v-qty-stepper,
+  .v-reviews-summary,
+  .v-review-card,
+  .v-hero-carousel,
+  .v-hero-carousel__arrow,
+  .v-promo-banner,
+  .primary-nav__dropdown,
+  .v-collection-card,
+  .v-value-item,
+  .v-cart-item,
+  .v-summary-card,
+  .v-checkout-card,
+  .v-confirmation-card,
+  .v-confirm-dialog,
+  .v-demo-notice,
+  .v-confirmation-ref {
+    border: 1px solid ButtonText;
+  }
+
+  .primary-nav__link[aria-current="page"]::after {
+    background-color: Highlight;
+  }
+
+  .v-tab-btn[aria-selected="true"]::after {
+    border-block-end-color: Highlight;
+  }
+
+  .v-reviews-fill {
+    background-color: Highlight;
+    forced-color-adjust: none;
+  }
+
+  .v-hero-carousel__dot::after {
+    border: 1px solid ButtonText;
+  }
+
+  .v-hero-carousel__dot[aria-current="true"]::after {
+    background-color: Highlight;
+    border-color: Highlight;
+  }
+
+  .vendra-logo-link {
+    background-color: var(--surface);
+    forced-color-adjust: none;
+    padding: var(--s1) var(--s2);
+  }
+
+  .vendra-logo-link--dark {
+    background-color: var(--black-900);
+  }
+
+  :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
