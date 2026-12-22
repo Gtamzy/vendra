@@ -325,25 +325,14 @@
     gap: var(--s1);
   }
 
-  .header-login-btn,
-  .header-signup-btn {
-    padding-inline: var(--s3);
-    font-size: var(--fs-body-m);
+  .header-auth-slot .header-auth-buttons {
+    display: none;
   }
 
   .header-account-avatar {
     inline-size: 32px;
     block-size: 32px;
   }
-}
-
-@media (max-width: 639.98px) {
-  .header-auth-slot .header-login-btn {
-    display: none;
-  }
-}
-
-@media (max-width: 767.98px) {
 
   .v-promo-banner__content {
     max-inline-size: 84%;
