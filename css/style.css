@@ -707,7 +707,7 @@ p {
 
 .header-login-btn,
 .header-signup-btn {
-  border-radius: var(--r-full);
+  border-radius: var(--r-sm);
   white-space: nowrap;
 }
 
@@ -877,25 +877,13 @@ p {
   z-index: 1;
 }
 
-.footer-newsletter-bg {
-  position: absolute;
-  inset: 0;
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-  object-position: center;
-  filter: blur(26px) brightness(0.92) saturate(1.08);
-  transform: scale(1.14);
-  pointer-events: none;
-}
-
 .footer-newsletter-img {
   position: relative;
   z-index: 1;
   display: block;
   inline-size: 100%;
   block-size: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
@@ -1341,7 +1329,7 @@ p {
 }
 
 .v-hero-carousel .v-btn {
-  border-radius: var(--r-full);
+  border-radius: var(--r-sm);
   padding-inline: var(--s6);
 }
 

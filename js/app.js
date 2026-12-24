@@ -46,12 +46,42 @@ const SOCIAL_PLACEHOLDERS = [
 ];
 
 const FOOTER_NEWSLETTER_IMAGES = [
-  './assets/images/newsletter/newsletter-1.jpg',
-  './assets/images/newsletter/newsletter-2.jpg',
-  './assets/images/newsletter/newsletter-3.jpg',
-  './assets/images/newsletter/newsletter-4.jpg',
-  './assets/images/newsletter/newsletter-5.jpg',
-  './assets/images/newsletter/newsletter-6.jpg',
+  {
+    src: './assets/images/banners/footer-newsletter.jpg',
+    width: 1344,
+    height: 756,
+    position: 'center',
+  },
+  {
+    src: './assets/images/hero/hero-slide-fashion.jpg',
+    width: 1344,
+    height: 756,
+    position: '72% center',
+  },
+  {
+    src: './assets/images/banners/banner-community-picks.jpg',
+    width: 1248,
+    height: 832,
+    position: '72% center',
+  },
+  {
+    src: './assets/images/hero/hero-slide-tech.jpg',
+    width: 1344,
+    height: 756,
+    position: '70% center',
+  },
+  {
+    src: './assets/images/hero/hero-slide-home.jpg',
+    width: 1344,
+    height: 756,
+    position: '78% center',
+  },
+  {
+    src: './assets/images/banners/banner-everyday-essentials.jpg',
+    width: 1248,
+    height: 832,
+    position: '75% center',
+  },
 ];
 
 let lastCartCount = 0;
@@ -497,26 +527,20 @@ function renderFooter() {
 
   const newsMedia = document.createElement('div');
   newsMedia.className = 'footer-newsletter-media';
-  const newsSlides = FOOTER_NEWSLETTER_IMAGES.map((src, idx) => {
+  const newsSlides = FOOTER_NEWSLETTER_IMAGES.map((entry, idx) => {
     const slide = document.createElement('div');
     slide.className = `footer-newsletter-slide${idx === 0 ? ' is-active' : ''}`;
 
-    const bg = document.createElement('img');
-    bg.className = 'footer-newsletter-bg';
-    bg.src = src;
-    bg.alt = '';
-    bg.setAttribute('aria-hidden', 'true');
-    bg.loading = 'lazy';
-
     const img = document.createElement('img');
     img.className = `footer-newsletter-img${idx === 0 ? ' is-active' : ''}`;
-    img.src = src;
+    img.src = entry.src;
     img.alt = '';
-    img.width = 736;
-    img.height = 920;
+    img.width = entry.width;
+    img.height = entry.height;
+    img.style.objectPosition = entry.position;
     img.loading = 'lazy';
 
-    slide.replaceChildren(bg, img);
+    slide.replaceChildren(img);
     return { slide, img };
   });
   newsMedia.replaceChildren(...newsSlides.map((s) => s.slide));
